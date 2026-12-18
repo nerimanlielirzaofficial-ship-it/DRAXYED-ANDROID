@@ -1,0 +1,5 @@
+DRAXYED Android wrapper source project prepared.
+Included engine: DRAXYED ULTIMATE 2.1.0 injector.js
+APK build status: NOT BUILT — Gradle and Android SDK are not installed in the current build environment.
+Device testing status: NOT TESTED.
+Read README.md before building and testing.
